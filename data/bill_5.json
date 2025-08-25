@@ -1,0 +1,33 @@
+{
+  "order_id": 5,
+  "mode": "Dine-In",
+  "payment_method": "Cash",
+  "items": [
+    {
+      "name": "Chicken Biryani",
+      "price": 250.0,
+      "qty": 1,
+      "gst_rate": 0.05
+    },
+    {
+      "name": "Cold Coffee",
+      "price": 80.0,
+      "qty": 1,
+      "gst_rate": 0.05
+    },
+    {
+      "name": "Masala Dosa",
+      "price": 90.0,
+      "qty": 2,
+      "gst_rate": 0.05
+    }
+  ],
+  "bill": {
+    "subtotal": 510.0,
+    "gst": 25.5,
+    "gross": 535.5,
+    "discount_percent": 23,
+    "discount_amount": 123.17,
+    "total_payable": 412.33
+  }
+}

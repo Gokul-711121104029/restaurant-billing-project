@@ -1,0 +1,5 @@
+id,mode,total,gst,discount_amount,payment_method,created_at
+1,Dine-In,273.0,13.0,0.0,Cash,2025-08-25 10:08:30
+2,Takeaway,189.0,9.0,0.0,UPI,2025-08-25 10:08:30
+3,Dine-In,472.5,25.0,52.5,Card,2025-08-25 10:08:30
+4,Dine-In,289.28,14.5,15.22,Cash,2025-08-25 10:08:30

@@ -1,0 +1,10 @@
+name,category,price,gst_rate
+Margherita Pizza,Pizza,180.0,0.05
+Veggie Delight Pizza,Pizza,220.0,0.05
+Paneer Tikka,Starter,150.0,0.05
+Masala Dosa,South Indian,90.0,0.05
+Idli (2 pcs),South Indian,40.0,0.05
+Chicken Biryani,Main Course,250.0,0.05
+Butter Naan,Bread,35.0,0.05
+Gulab Jamun (2 pcs),Dessert,60.0,0.05
+Cold Coffee,Beverage,80.0,0.05
